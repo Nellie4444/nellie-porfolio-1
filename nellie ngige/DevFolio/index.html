@@ -5,7 +5,8 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Nellie Ngige | Portfolio</title>
-  <meta name="description" content="Explore the portfolio, skills, and projects of Nellie Ngige, an information technology professional and web developer.">
+  <meta name="description"
+    content="Explore the portfolio, skills, and projects of Nellie Ngige, an information technology professional and web developer.">
   <meta name="keywords" content="Nellie Ngige, web developer, Java, portfolio">
 
   <!-- Favicons -->
@@ -15,7 +16,9 @@
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -48,15 +51,27 @@
       --heading-color: #ffffff;
       box-shadow: 0 8px 28px rgba(8, 17, 29, .16);
     }
-    .header .logo h1 { font-size: 25px; letter-spacing: .04em; }
-    .navmenu a { font-size: 13px; letter-spacing: .04em; }
-    .navmenu>ul>li>a:before { background: #d7bb81; }
+
+    .header .logo h1 {
+      font-size: 25px;
+      letter-spacing: .04em;
+    }
+
+    .navmenu a {
+      font-size: 13px;
+      letter-spacing: .04em;
+    }
+
+    .navmenu>ul>li>a:before {
+      background: #d7bb81;
+    }
 
     .dark-background {
       --background-color: #101c2c;
       --default-color: #f6f2e9;
       --heading-color: #ffffff;
     }
+
     .accent-background {
       --background-color: #17283d;
       --default-color: #f6f2e9;
@@ -66,19 +81,37 @@
       --contrast-color: #ffffff;
     }
 
-    .hero { min-height: min(760px, 88vh); }
+    .hero {
+      min-height: min(760px, 88vh);
+    }
+
     .hero:before {
       background: linear-gradient(90deg, rgba(10, 22, 38, .82), rgba(10, 22, 38, .45));
     }
+
     .hero h2 {
       max-width: 900px;
       font-size: clamp(42px, 7vw, 76px);
       font-weight: 700;
       letter-spacing: -.035em;
     }
-    .hero p { font-size: clamp(18px, 2.4vw, 25px); }
-    .hero p span { border-bottom-color: #d7bb81; }
-    .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 22px; }
+
+    .hero p {
+      font-size: clamp(18px, 2.4vw, 25px);
+    }
+
+    .hero p span {
+      border-bottom-color: #d7bb81;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
     .hero-actions a {
       padding: 12px 22px;
       border: 1px solid #d7bb81;
@@ -89,25 +122,73 @@
       letter-spacing: .08em;
       text-transform: uppercase;
     }
-    .hero-actions a:first-child { background: #b89554; color: #101c2c; }
-    .hero-actions a:hover { background: #d7bb81; color: #101c2c; }
 
-    .section { padding: 84px 0; }
-    .section-title h2 { letter-spacing: .06em; }
-    .section-title h2:after { background: #b89554; }
-    .about .about-me br { display: none; }
-    .about .about-me p { line-height: 1.85; }
-    .about .about-info strong { color: #152438; }
-    .skills-content .progress-bar { background-color: #b89554; }
-    .resume .resume-title { color: #152438; }
+    .hero-actions a:first-child {
+      background: #b89554;
+      color: #101c2c;
+    }
+
+    .hero-actions a:hover {
+      background: #d7bb81;
+      color: #101c2c;
+    }
+
+    .section {
+      padding: 84px 0;
+    }
+
+    .section-title h2 {
+      letter-spacing: .06em;
+    }
+
+    .section-title h2:after {
+      background: #b89554;
+    }
+
+    .about .about-me br {
+      display: none;
+    }
+
+    .about .about-me p {
+      line-height: 1.85;
+    }
+
+    .about .about-info strong {
+      color: #152438;
+    }
+
+    .skills-content .progress-bar {
+      background-color: #b89554;
+    }
+
+    .resume .resume-title {
+      color: #152438;
+    }
 
     #portfolio {
       padding: 84px max(6%, calc((100% - 1140px) / 2));
       background: #f0eee8;
     }
-    #portfolio h2 { color: #152438; font-size: 32px; font-weight: 700; }
-    #portfolio .portfolio-intro { margin: 0 auto 34px; color: #66717e; }
-    .project-filters { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: -8px 0 32px; }
+
+    #portfolio h2 {
+      color: #152438;
+      font-size: 32px;
+      font-weight: 700;
+    }
+
+    #portfolio .portfolio-intro {
+      margin: 0 auto 34px;
+      color: #66717e;
+    }
+
+    .project-filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: -8px 0 32px;
+    }
+
     .project-filters button {
       padding: 9px 18px;
       border: 1px solid #d5ccba;
@@ -120,10 +201,23 @@
       text-transform: uppercase;
       transition: background .2s ease, color .2s ease, border-color .2s ease;
     }
+
     .project-filters button:hover,
-    .project-filters button.filter-active { border-color: #152438; background: #152438; color: #fff; }
-    .project-filters button:focus-visible { outline: 3px solid #b89554; outline-offset: 3px; }
-    .project-card[hidden] { display: none !important; }
+    .project-filters button.filter-active {
+      border-color: #152438;
+      background: #152438;
+      color: #fff;
+    }
+
+    .project-filters button:focus-visible {
+      outline: 3px solid #b89554;
+      outline-offset: 3px;
+    }
+
+    .project-card[hidden] {
+      display: none !important;
+    }
+
     .project-card {
       overflow: hidden;
       padding: 0;
@@ -132,12 +226,39 @@
       box-shadow: 0 12px 32px rgba(21, 36, 56, .08);
       transition: transform .25s ease, box-shadow .25s ease;
     }
-    .project-card:hover { transform: translateY(-5px); box-shadow: 0 18px 38px rgba(21, 36, 56, .14); }
-    .project-card img { display: block; width: 100%; height: 220px; object-fit: cover; }
-    .project-content { padding: 24px; }
-    .project-card h3 { color: #152438; font-size: 19px; }
-    .project-card p { color: #606b79; }
-    .technologies { display: flex; flex-wrap: wrap; gap: 7px; margin: 16px 0 20px; }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 38px rgba(21, 36, 56, .14);
+    }
+
+    .project-card img {
+      display: block;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .project-content {
+      padding: 24px;
+    }
+
+    .project-card h3 {
+      color: #152438;
+      font-size: 19px;
+    }
+
+    .project-card p {
+      color: #606b79;
+    }
+
+    .technologies {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin: 16px 0 20px;
+    }
+
     .technologies span {
       padding: 5px 9px;
       border-radius: 2px;
@@ -147,6 +268,7 @@
       font-weight: 600;
       letter-spacing: .04em;
     }
+
     .project-card a {
       background: #152438;
       border-radius: 3px;
@@ -155,28 +277,62 @@
       letter-spacing: .06em;
       text-transform: uppercase;
     }
-    .project-card a:hover { background: #b89554; color: #fff; }
+
+    .project-card a:hover {
+      background: #b89554;
+      color: #fff;
+    }
+
     .services .service-item {
       height: 100%;
       border: 1px solid rgba(21, 36, 56, .08);
       border-radius: 6px;
       box-shadow: 0 10px 28px rgba(21, 36, 56, .05);
     }
-    .services .service-item .icon { background: #152438; color: #d7bb81; }
-    .services .service-item:hover .icon { background: #b89554; color: #fff; }
-    .contact .info-item { border-radius: 5px; background: #fff; }
-    .php-email-form button[type=submit] { background: #152438; }
-    .php-email-form button[type=submit]:hover { background: #b89554; }
-    .footer { --background-color: #101c2c; }
+
+    .services .service-item .icon {
+      background: #152438;
+      color: #d7bb81;
+    }
+
+    .services .service-item:hover .icon {
+      background: #b89554;
+      color: #fff;
+    }
+
+    .contact .info-item {
+      border-radius: 5px;
+      background: #fff;
+    }
+
+    .php-email-form button[type=submit] {
+      background: #152438;
+    }
+
+    .php-email-form button[type=submit]:hover {
+      background: #b89554;
+    }
+
+    .footer {
+      --background-color: #101c2c;
+    }
 
     @media (max-width: 767px) {
-      .hero { min-height: 72vh; }
-      .section { padding: 64px 0; }
-      #portfolio { padding: 64px 20px; }
+      .hero {
+        min-height: 72vh;
+      }
+
+      .section {
+        padding: 64px 0;
+      }
+
+      #portfolio {
+        padding: 64px 20px;
+      }
     }
   </style>
 
- 
+
 </head>
 
 <body class="index-page">
@@ -212,7 +368,8 @@
 
       <img src="assets/img/hero.jpg" alt="" data-aos="fade-in">
 
-      <div class="container d-flex flex-column align-items-center justify-content-center text-center" data-aos="fade-up" data-aos-delay="100">
+      <div class="container d-flex flex-column align-items-center justify-content-center text-center" data-aos="fade-up"
+        data-aos-delay="100">
         <h2>I’m Nellie Ngige</h2>
         <p><span class="typed" data-typed-items="Web Developer, Java Developer, IT Professional"></span></p>
         <div class="hero-actions">
@@ -250,34 +407,39 @@
               <div class="progress">
                 <span class="skill"><span>HTML</span> <i class="val">100%</i></span>
                 <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                  <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0"
+                    aria-valuemax="100"></div>
                 </div>
               </div><!-- End Skills Item -->
 
               <div class="progress">
                 <span class="skill"><span>CSS</span> <i class="val">90%</i></span>
                 <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                  <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                  </div>
                 </div>
               </div><!-- End Skills Item -->
 
               <div class="progress">
                 <span class="skill"><span>JavaScript</span> <i class="val">75%</i></span>
                 <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                  <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                  </div>
                 </div>
               </div><!-- End Skills Item -->
 
               <div class="progress">
                 <span class="skill"><span>java</span> <i class="val">65%</i></span>
                 <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+                  <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+                  </div>
                 </div>
               </div><!-- End Skills Item -->
-               <div class="progress">
+              <div class="progress">
                 <span class="skill"><span>MySQL</span> <i class="val">85%</i></span>
                 <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                  <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                  </div>
                 </div>
               </div><!-- End Skills Item -->
 
@@ -290,13 +452,13 @@
               <p>
                 I am a passionate and motivated Information Technology enthusiast <br>
                 with a strong interest in technology, software development, and problem-solving.<br>
-                 I enjoy exploring innovative ideas, learning new technologies, and creating practical<br>
-                  solutions to real-world challenges. I have skills in web development, including HTML, CSS,<br>
-                   JavaScript, and java, and I am continuously expanding my technical knowledge.<br>
-                    My interests also extend to cybersecurity, networking, and emerging technologies.<br>
-                     I consider myself a creative, adaptable, and dedicated individual who values continuous learning, <br>
-                     teamwork, and personal growth. I aspire to use technology to make a meaningful impact, develop <br>
-                     innovative solutions, and grow into a well-rounded IT professional.
+                I enjoy exploring innovative ideas, learning new technologies, and creating practical<br>
+                solutions to real-world challenges. I have skills in web development, including HTML, CSS,<br>
+                JavaScript, and java, and I am continuously expanding my technical knowledge.<br>
+                My interests also extend to cybersecurity, networking, and emerging technologies.<br>
+                I consider myself a creative, adaptable, and dedicated individual who values continuous learning, <br>
+                teamwork, and personal growth. I aspire to use technology to make a meaningful impact, develop <br>
+                innovative solutions, and grow into a well-rounded IT professional.
               </p>
             </div>
           </div>
@@ -313,7 +475,7 @@
       <div class="container section-title" data-aos="fade-up">
         <h2>Resume</h2>
         <p>Motivated and detail-oriented, with a passion for learning new technologies and growing as a developer.</p>
-       
+
       </div><!-- End Section Title -->
 
       <div class="container">
@@ -324,35 +486,37 @@
             <h3 class="resume-title">Education</h3>
             <div class="resume-item">
               <h4>Bachelor of Science in Information Technology</h4>
-        
-            <p><em>Mount Kenya University</em></p>
-              <p>Gained knowledge and practical skills in software development, web technologies, databases, networking, and information systems.</p>
+
+              <p><em>Mount Kenya University</em></p>
+              <p>Gained knowledge and practical skills in software development, web technologies, databases, networking,
+                and information systems.</p>
             </div>
 
             <div class="resume-item">
               <h4>Web Development</h4>
               <p><em>Pwani Teknowgalz Institute</em></p>
-              <p> Gained practical experience in web development, learning to design and build websites using HTML, CSS, and other web technologies while strengthening problem-solving and technical skills.</p>
+              <p> Gained practical experience in web development, learning to design and build websites using HTML, CSS,
+                and other web technologies while strengthening problem-solving and technical skills.</p>
             </div><!-- Edn Resume Item -->
 
             <h3 class="resume-title">Professional Experience</h3>
             <div class="resume-item">
               <h4>Web Development</h4>
               <h5> Present</h5>
-             
-                <ul>
-                  <li>Designed and developed responsive websites using HTML ,CSS,JavaScript and Bootstrap</li>
-                  <li>Created interactive web pages and user friendly interfaces</li>
-                  <li>Gained practical exposure to digital skills, web development, and problem-solving</li>
-                </ul>
+
+              <ul>
+                <li>Designed and developed responsive websites using HTML ,CSS,JavaScript and Bootstrap</li>
+                <li>Created interactive web pages and user friendly interfaces</li>
+                <li>Gained practical exposure to digital skills, web development, and problem-solving</li>
+              </ul>
             </div><!-- Edn Resume Item -->
 
             <div class="resume-item">
               <h4>Software Development</h4>
               <ul>
-                <li>Developed  Java-based applications using object-oriented programming concepts</li>
+                <li>Developed Java-based applications using object-oriented programming concepts</li>
                 <li>Implemented classes, methods, arrays, loops, and conditional statements</li>
-                
+
               </ul>
             </div><!-- Edn Resume Item -->
             <div class="resume-item">
@@ -361,25 +525,25 @@
                 <li>Practiced computer software installation, configuration and troubleshooting</li>
                 <li>Worked with Windows and Linux environments</li>
                 <li>Gained practical exposure to development tools, Git and Visual Studio Code</li>
-                
-                
+
+
               </ul>
-               </div><!-- Edn Resume Item -->
-               
+            </div><!-- Edn Resume Item -->
+
             <div class="resume-item">
               <h4>Database Development</h4>
               <ul>
                 <li>Worked with MySQL to create and manage databases</li>
                 <li>Practiced writing SQL queries and organising stored information</li>
-                            
+
               </ul>
-               </div><!-- Edn Resume Item -->
+            </div><!-- Edn Resume Item -->
 
             <div class="resume-item">
               <h4>Personal Projects</h4>
               <ul>
                 <li>Designed an online Resort Reservation Management System</li>
-                <li>Created restaurant menu  and interactive web pages</li>
+                <li>Created restaurant menu and interactive web pages</li>
               </ul>
             </div><!-- Edn Resume Item -->
 
@@ -411,7 +575,8 @@
               <a href="#" class="stretched-link">
                 <h3>Website Design and Development</h3>
               </a>
-              <p>I create attractive ,user-friendly webites that present information clearly and provide a good browsing experience.</p>
+              <p>I create attractive ,user-friendly webites that present information clearly and provide a good browsing
+                experience.</p>
             </div>
           </div><!-- End Service Item -->
 
@@ -435,7 +600,8 @@
               <a href="#" class="stretched-link">
                 <h3>Responsive Web Design</h3>
               </a>
-              <p>I design websites that adapt to different screen sizes, including computers,tables and mobile phones.</p>
+              <p>I design websites that adapt to different screen sizes, including computers,tables and mobile phones.
+              </p>
             </div>
           </div><!-- End Service Item -->
 
@@ -447,7 +613,7 @@
               <a href="#" class="stretched-link">
                 <h3>Website Maintanance</h3>
               </a>
-              <p>I assist  with updating website content, fixing basic errors and keeping websites functional.</p>
+              <p>I assist with updating website content, fixing basic errors and keeping websites functional.</p>
               <a href="#" class="stretched-link"></a>
             </div>
           </div><!-- End Service Item -->
@@ -460,11 +626,12 @@
               <a href="#" class="stretched-link">
                 <h3>Computer and IT support</h3>
               </a>
-              <p>I provide basic technical assistance, troubleshoot common computer problems and help users with software and hardware issues.</p>
+              <p>I provide basic technical assistance, troubleshoot common computer problems and help users with
+                software and hardware issues.</p>
               <a href="#" class="stretched-link"></a>
-            </div> 
-            </div><!--End Service Item-->
-            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+            </div>
+          </div><!--End Service Item-->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
             <div class="service-item position-relative">
               <div class=" icon fs-1">
                 <i class="bi bi-database"></i>
@@ -474,10 +641,10 @@
               </a>
               <p>I assist in creating and organising databases for efficient information storag and management.</p>
               <a href="#" class="stretched-link"></a>
-            </div> 
-            </div><!--End Service Item-->
-          
-      </div>
+            </div>
+          </div><!--End Service Item-->
+
+        </div>
 
     </section><!-- /Services Section -->
 
@@ -492,28 +659,32 @@
 
           <div class="col-lg-3 col-md-6">
             <div class="stats-item text-center w-100 h-100">
-              <span data-purecounter-start="0" data-purecounter-end="52" data-purecounter-duration="0" class="purecounter">232</span>
+              <span data-purecounter-start="0" data-purecounter-end="52" data-purecounter-duration="0"
+                class="purecounter">232</span>
               <p>Clients</p>
             </div>
           </div><!-- End Stats Item -->
 
           <div class="col-lg-3 col-md-6">
             <div class="stats-item text-center w-100 h-100">
-              <span data-purecounter-start="0" data-purecounter-end="21" data-purecounter-duration="0" class="purecounter">521</span>
+              <span data-purecounter-start="0" data-purecounter-end="21" data-purecounter-duration="0"
+                class="purecounter">521</span>
               <p>Projects</p>
             </div>
           </div><!-- End Stats Item -->
 
           <div class="col-lg-3 col-md-6">
             <div class="stats-item text-center w-100 h-100">
-              <span data-purecounter-start="0" data-purecounter-end="143" data-purecounter-duration="0" class="purecounter">1453</span>
+              <span data-purecounter-start="0" data-purecounter-end="143" data-purecounter-duration="0"
+                class="purecounter">1453</span>
               <p>Hours Of Support</p>
             </div>
           </div><!-- End Stats Item -->
 
           <div class="col-lg-3 col-md-6">
             <div class="stats-item text-center w-100 h-100">
-              <span data-purecounter-start="0" data-purecounter-end="10" data-purecounter-duration="0" class="purecounter">32</span>
+              <span data-purecounter-start="0" data-purecounter-end="10" data-purecounter-duration="0"
+                class="purecounter">32</span>
               <p>Awards</p>
             </div>
           </div><!-- End Stats Item -->
@@ -525,93 +696,90 @@
     </section><!-- /Stats Section -->
 
     <!-- Portfolio Section -->
-     <!-- PORTFOLIO SECTION -->
-<section id="portfolio">
-    <h2>My Portfolio</h2>
-    <p class="portfolio-intro">
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio">
+      <h2>My Portfolio</h2>
+      <p class="portfolio-intro">
         Here are some of the projects I have worked on
         as an Information Technology enthusiast and web developer.
-    .
-    </p>
+        .
+      </p>
 
-    <div class="project-filters" role="group" aria-label="Filter projects" hidden>
+      <div class="project-filters" role="group" aria-label="Filter projects" hidden>
         <button type="button" class="filter-active" data-project-filter="all" aria-pressed="true">All</button>
         <button type="button" data-project-filter="web" aria-pressed="false">Web</button>
         <button type="button" data-project-filter="java" aria-pressed="false">Java</button>
-    </div>
+      </div>
 
-    <div class="portfolio-container">
+      <div class="portfolio-container">
 
         <!-- PROJECT 1 -->
         <div class="project-card" data-project-category="web">
-            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600"
-                 alt="Resort Reservation System">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600" alt="Resort Reservation System">
 
-            <div class="project-content">
-                <h3>Online Resort Reservation Management System</h3>
+          <div class="project-content">
+            <h3>Online Resort Reservation Management System</h3>
 
-                <p>
-                    A web-based system designed to help customers
-                    view resort information and make reservations
-                    conveniently. The system aims to simplify
-                    the reservation process.
-                </p>
+            <p>
+              A web-based system designed to help customers
+              view resort information and make reservations
+              conveniently. The system aims to simplify
+              the reservation process.
+            </p>
 
-                <div class="technologies">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>javascript</span>
-                    
-                </div>
+            <div class="technologies">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>javascript</span>
 
-                <a href="https://github.com/Nellie4444/Online-Resort-Reservation-Management-System" class="project-button">View Project</a>
             </div>
+
+            <a href="../Online Resort Managment System/index.html" class="project-button">View Project</a>
+          </div>
         </div>
 
         <!-- PROJECT 2 -->
         <div class="project-card" data-project-category="java">
-            <img src="assets/img/mealmate.jpeg"
-                 alt="restaurant meal mate" width="290" height="=260">
+          <img src="assets/img/mealmate.jpeg" alt="restaurant meal mate" width="290" height="=260">
 
-            <div class="project-content">
-                <h3>Restaurant Meal Mate</h3>
+          <div class="project-content">
+            <h3>Restaurant Meal Mate</h3>
 
-                <p>
-                   Its a java-based restaurant management program to help customers 
-                   view available meals,place food orders and calculate payments.
-                </p>
+            <p>
+              Its a java-based restaurant management program to help customers
+              view available meals,place food orders and calculate payments.
+            </p>
 
-                <div class="technologies">
-                    <span>Java</span>
-                    <span>OOP</span>
-                    <span>Arrays</span>
-                </div>
-
-                <a href="https://github.com/Nellie4444/restaurant-meal-mate.git" class="project-button">View Project</a>
+            <div class="technologies">
+              <span>Java</span>
+              <span>OOP</span>
+              <span>Arrays</span>
             </div>
+
+            <a href="https://github.com/Nellie4444/restaurant-meal-mate.git" class="project-button">View Project</a>
+          </div>
         </div>
 
         <!-- PROJECT 3 -->
         <div class="project-card" data-project-category="web">
-            <img src="assets/img/hercode.jpeg"
-                 alt="BootCamp Inititative" width="250" height="400" >
+          <img src="assets/img/hercode.jpeg" alt="BootCamp Inititative" width="250" height="400">
 
-            <div class="project-content">
-                <h3>BootCamp Inititative</h3>
+          <div class="project-content">
+            <h3>BootCamp Inititative</h3>
 
-                <p>
-                  The BootCamp inititative equips young people with
-                   practical digital skills, mentorship and opportunities  
-                   to grow in the tech indusry  
-                </p>
+            <p>
+              The BootCamp inititative equips young people with
+              practical digital skills, mentorship and opportunities
+              to grow in the tech indusry
+            </p>
 
-                <div class="technologies">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                </div>
+            <div class="technologies">
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
 
-                <a href="https://github.com/Nellie4444/HerCode-Initiative" class="project-button">View Project</a>
-                    </div><!-- End Portfolio Container -->
+            <a href="../../HerCode Initiative/index.html" class="project-button">View Project</a>
+          </div><!-- End Portfolio Container -->
 
         </div>
 
@@ -619,9 +787,9 @@
 
     </section><!-- /Portfolio Section -->
 
-              
 
-  <!-- Testimonials Section -->
+
+    <!-- Testimonials Section -->
     <section id="testimonials" class="testimonials section accent-background">
 
       <img src="assets/img/testimonials-bg.jpg" class="testimonials-bg" alt="">
@@ -652,7 +820,8 @@
                 <h3>Saul mwangi</h3>
                 <h4>Ceo &amp; Founder</h4>
                 <div class="stars">
-                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                 </div>
                 <p>
                   <i class="bi bi-quote quote-icon-left"></i>
@@ -668,7 +837,8 @@
                 <h3>Naomi Barongo</h3>
                 <h4>Designer</h4>
                 <div class="stars">
-                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                 </div>
                 <p>
                   <i class="bi bi-quote quote-icon-left"></i>
@@ -684,7 +854,8 @@
                 <h3>Jena mwikali</h3>
                 <h4>Store Owner</h4>
                 <div class="stars">
-                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                 </div>
                 <p>
                   <i class="bi bi-quote quote-icon-left"></i>
@@ -694,13 +865,14 @@
               </div>
             </div><!-- End testimonial item -->
 
-                       <div class="swiper-slide">
+            <div class="swiper-slide">
               <div class="testimonial-item">
                 <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
                 <h3>kennedy Onyango</h3>
                 <h4>Entrepreneur</h4>
                 <div class="stars">
-                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                 </div>
                 <p>
                   <i class="bi bi-quote quote-icon-left"></i>
@@ -805,7 +977,8 @@
 
     <div class="container">
       <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Nellie Ngige</strong> <span>All Rights Reserved</span></p>
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Nellie Ngige</strong> <span>All Rights Reserved</span>
+        </p>
       </div>
       <div class="social-links d-flex justify-content-center">
         <a href="https://x.com/Nellie22964352"><i class="bi bi-twitter-x"></i></a>
@@ -817,14 +990,15 @@
         <!-- You can delete the links only if you've purchased the pro version. -->
         <!-- Licensing information: https://bootstrapmade.com/license/ -->
         <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Portfolio by Nellie Ngige 
+        Portfolio by Nellie Ngige
       </div>
     </div>
 
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
 
   <!-- Preloader -->
   <div id="preloader"></div>
