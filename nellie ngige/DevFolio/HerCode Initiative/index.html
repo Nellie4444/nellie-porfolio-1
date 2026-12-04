@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HerCode Initiative Bootcamp</title>
+    <style>
+        body {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.65), rgba(255, 255, 255, 0.65)), url('hercode2.jpg.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: #090303;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        nav {
+            margin-bottom: 20px;
+            padding: 10px 15px;
+            background-color: rgba(21, 61, 61, 0.9);
+            border-radius: 6px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        h1, h2 {
+            color: rgb(21, 61, 61);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        form input,
+        form select,
+        form textarea {
+            width: 100%;
+            max-width: 350px;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #888;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        form textarea {
+            height: 80px;
+        }
+
+        button[type="submit"] {
+            background-color: rgb(21, 61, 61);
+            color: #ffffff;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #007bff;
+        }
+
+        .contact-links a {
+            display: inline-block;
+            margin-right: 15px;
+            margin-top: 10px;
+            color: rgb(21, 61, 61);
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: rgb(47, 105, 107);
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <nav>
+            <a href="../nellie ngige/DevFolio/index.html">&larr; Back to Portfolio</a>
+            <a href="index.html">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#register">Register</a>
+        </nav>
+
+        <h1>Welcome to HerCode Initiative Bootcamp</h1>
+        <p>
+            Our coding bootcamp helps girls develop technology skills, build confidence,
+            and prepare for careers in the digital world. No previous coding experience
+            is required. Everyone is welcome to learn.
+        </p>
+
+        <h2 id="skills">Skills You Will Learn</h2>
+        <ul>
+            <li>HTML - Building websites</li>
+            <li>CSS - Designing websites</li>
+            <li>JavaScript - Making websites interactive</li>
+            <li>Python - Learning programming</li>
+            <li>Problem Solving</li>
+        </ul>
+
+        <h2>Requirements for Joining</h2>
+        <ul>
+            <li>Interest in technology</li>
+            <li>Willingness to learn</li>
+            <li>Basic computer knowledge</li>
+            <li>Commitment to attend classes</li>
+            <li>No previous coding experience needed</li>
+        </ul>
+
+        <h2 id="register">Register Now</h2>
+        <form onsubmit="alert('Thank you for registering with HerCode Initiative!'); return false;">
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required><br>
+
+            <label for="age">Age:</label><br>
+            <input type="number" id="age" name="age" placeholder="Enter your age" min="10" max="100" required><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required><br>
+
+            <label for="language">Preferred Programming Language:</label><br>
+            <select id="language" name="language" required>
+                <option value="">Select a language</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="Python">Python</option>
+            </select><br>
+
+            <label for="reason">Why do you want to join?</label><br>
+            <textarea id="reason" name="reason" placeholder="Tell us why you want to join" required></textarea><br>
+
+            <button type="submit">Submit Registration</button>
+        </form>
+
+        <br>
+        <address>
+            <strong>HerCode Initiative</strong><br>
+            Shanzu, Mombasa<br>
+            P.O. BOX 12345-80100<br>
+            Email: <a href="mailto:info@hercodeinitiative.com">info@hercodeinitiative.com</a>
+        </address>
+
+        <div class="contact-links">
+            <a href="mailto:info@hercodeinitiative.com">Contact Us</a>
+            <a href="tel:+254712345678">Call Us</a>
+            <a href="https://www.hercodeinitiative.com" target="_blank">Visit Our Website</a>
+        </div>
+
+        <footer>
+            <p style="font-size: 16px; font-style: italic; margin: 0;">
+                Empowering Girls Through Technology | &copy; 2026 HerCode Initiative. All rights reserved.
+            </p>
+        </footer>
+    </div>
+</body>
+
+</html>
